@@ -8,23 +8,8 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:c-natal-2026-beatriz-oliveira@aae-trampolins
-DTSTAMP:20261209T222613Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Festa de Natal AAE
-LOCATION:
-DESCRIPTION:Evento do clube
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Amanhã: Festa de Natal AAE
-TRIGGER:-PT240M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:c-terdmt-2027-beatriz-oliveira@aae-trampolins
-DTSTAMP:20261209T222613Z
+DTSTAMP:20261209T223623Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Territorial DMT e de Níveis
@@ -41,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c-qdmt-2027-beatriz-oliveira@aae-trampolins
-DTSTAMP:20261209T222613Z
+DTSTAMP:20261209T223623Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Qualificativa de DMT
@@ -58,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c-tertri-2027-beatriz-oliveira@aae-trampolins
-DTSTAMP:20261209T222613Z
+DTSTAMP:20261209T223623Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Territorial TRI
@@ -74,7 +59,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c-qtri-2027-beatriz-oliveira@aae-trampolins
-DTSTAMP:20261209T222613Z
+DTSTAMP:20261209T223623Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Qualificativa de TRI
@@ -89,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c-agnmiudos-2027-beatriz-oliveira@aae-trampolins
-DTSTAMP:20261209T222613Z
+DTSTAMP:20261209T223623Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Taça AGN Miúdos
@@ -103,58 +88,43 @@ TRIGGER:-PT240M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c-mwz09ojife01-beatriz-oliveira@aae-trampolins
-DTSTAMP:20261209T222613Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Reunião Encarregados de educação
-LOCATION:Pavilhão AAE
-DESCRIPTION:Evento do clube\nPavilhão AAE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Amanhã: Reunião Encarregados de educação
-TRIGGER:-PT240M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:b-mwyj0v1a827s-beatriz-oliveira@aae-trampolins
-DTSTAMP:20261209T222613Z
+DTSTAMP:20261209T223623Z
 DTSTART:20261222T190000Z
 DTEND:20261222T210000Z
-SUMMARY:Outro · Festa de Natal AAE
+SUMMARY:Festa de Natal AAE
 LOCATION:
-DESCRIPTION:Festa de Natal AAE\nHora de Portugal.
+DESCRIPTION:Evento do clube\nHora de Portugal.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Outro às 19:00
+DESCRIPTION:Festa de Natal AAE às 19:00
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Amanhã: Outro às 19:00
+DESCRIPTION:Amanhã: Festa de Natal AAE às 19:00
 TRIGGER:-PT1380M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-mwz241jk9p4x-beatriz-oliveira@aae-trampolins
-DTSTAMP:20261209T222613Z
+DTSTAMP:20261209T223623Z
 DTSTART:20261203T194500Z
 DTEND:20261203T203000Z
-SUMMARY:Reunião · Reunião Encarregados de educação
+SUMMARY:Reunião Encarregados de educação
 LOCATION:Sala de reuniões no piso superior do pavilhão da AAE
-DESCRIPTION:Reunião Encarregados de educação\nSala de reuniões no piso
-  superior do pavilhão da AAE\nTópicos da Reunião:\n\nEquipa técnica\n
- Regras de funcionamento\nCalendário Desportivo\nFesta de Natal\nEquip
- amento\nRedes sociais\nOutros assuntos\nHora de Portugal.
+DESCRIPTION:Evento do clube\nPavilhão AAE\nSala de reuniões no piso su
+ perior do pavilhão da AAE\nTópicos da Reunião:\n\nEquipa técnica\nReg
+ ras de funcionamento\nCalendário Desportivo\nFesta de Natal\nEquipame
+ nto\nRedes sociais\nOutros assuntos\nHora de Portugal.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Reunião às 19:45
+DESCRIPTION:Reunião Encarregados de educação às 19:45
 TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Amanhã: Reunião às 19:45
+DESCRIPTION:Amanhã: Reunião Encarregados de educação às 19:45
 TRIGGER:-PT1425M
 END:VALARM
 END:VEVENT
